@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loly Rohii</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 44px;
+      background: #f3ede6;
+      color: #4a3f35;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+      text-align: center;
+      line-height: 1.9;
+    }
+    .card {
+      max-width: 580px;
+      margin: 18px auto;
+      background: #faf6f1;
+      border: 1px solid #e6ddd2;
+      border-radius: 26px;
+      padding: 34px 20px;
+      box-shadow: 0 12px 30px rgba(74, 63, 53, 0.06);
+    }
+    .lock-badge {
+      width: 50px;
+      height: 50px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: #e9dfd4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 13px;
+      color: #8c7b6c;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 31px;
+      color: #3d332a;
+      font-weight: 700;
+    }
+    .sub-name {
+      margin: 0 0 24px;
+      font-size: 15px;
+      color: #7b6c5f;
+    }
+    .clock-box {
+      background: #ffffff;
+      border: 1px solid #e8dfd4;
+      border-radius: 20px;
+      padding: 20px 14px;
+      margin: 0 0 20px;
+      box-shadow: 0 4px 12px rgba(74, 63, 53, 0.03);
+    }
+    .clock-time {
+      font-size: 36px;
+      font-weight: 700;
+      color: #b85d68;
+      letter-spacing: 1px;
+      direction: ltr;
+      line-height: 1.2;
+    }
+    .clock-status {
+      margin-top: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #b85d68;
+      min-height: 22px;
+    }
+    .open-btn {
+      width: 100%;
+      background: #ffffff;
+      border: 1px dashed #d8c7b6;
+      border-radius: 16px;
+      padding: 15px 14px;
+      color: #6b5c4f;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .open-btn.ready {
+      background: #b85d68;
+      border: none;
+      color: #ffffff;
+    }
+    .footer-note {
+      margin: 14px 0 0;
+      font-size: 13px;
+      color: #8c7b6c;
+      min-height: 22px;
+    }
+    #unlocked {
+      display: none;
+      margin-top: 22px;
+    }
+    .audio-btn {
+      background: #b85d68;
+      color: #ffffff;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 16px;
+      font-family: inherit;
+    }
+    .letter {
+      text-align: right;
+      white-space: pre-line;
+      background: #ffffff;
+      border: 1px solid #e8dfd4;
+      border-radius: 18px;
+      padding: 20px 18px;
+      font-size: 16px;
+      line-height: 2;
+      color: #4a3f35;
+    }
+    .brand-foot {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #8c7b6c;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div id="lockBadge" class="lock-badge">🔒</div>
+    <p class="kicker">لن تُفتح الرسالة والأغنية إلا في موعدها</p>
+    <h1>Loly Rohii</h1>
+    <p class="sub-name">الرابط خاص فيك ياعيون نونتك💘</p>
+
+    <div class="clock-box">
+      <div id="clockTime" class="clock-time">--:--:--</div>
+      <div id="clockStatus" class="clock-status"></div>
+    </div>
+
+    <button id="openBtn" class="open-btn" type="button">اضغطي هنا لفتح الرسالة والأغنية يا أجمل لولي</button>
+    <p id="footerNote" class="footer-note">🔒 الرسالة والأغنية مخفية ومحفوظة بأمان حتى 12:00 الليل</p>
+
+    <div id="unlocked">
+      <button id="playBtn" class="audio-btn" type="button">تشغيل الأغنية</button>
+      <audio id="song" src="song.mp3" preload="metadata"></audio>
+      <div class="letter">لولي يا اجمل شي صار لي في حياتي مع نهايه هذي السنه وقرب دخول سنه 2027 وقفت اتامل كل ايامنا اللي راحت وكل لحظه عشتها معك واحمد ربي الف مره انك كنتي اجمل حدث صار لي فيها وان الله رزقني بوجودك في حياتي بتنتهي سنه حبيتك فيها من كل قلبي وعشت فيها معك احلى ايام عمري وبتبدا سنه جديده وانا متاكده وواثقه اني بحبك فيها اكثر واكثر لان حبك في قلبي كل يوم يكبر ويتعمق وما يعرف حدود ولا نهايه يا لولي ابي استغل هذي اللحظه اللي نودع فيها سنه ونستقبل سنه جديده واعترف لك من جديد وللمره المليون اني احبك احبك بطريقه ما توصفها الحروف ولا تكفيها الكلمات احب تفاصيلك الصغيره قبل الكبيره احب صوتك وضحكتك وعيونك احب وجودك اللي يطمن قلبي ويملي دنيتي راحه وسعاده واحب كيف انك صرتي الامان والفرحه والملجا الوحيد لي في كل وقت وجودك جنبي هو الشي الوحيد اللي يعطي للايام معنى وقيمه ويجعل كل سنه تمر علي هي احلى سنيني بس لانك فيها ومنورتها امنيتي الوحيده ودعوتي اللي ما تفارق لساني في بدايه 2027 وفي كل سنه جايه انك تبقين معي طول العمر وان يديني ما تفارق يدينك مهما مرت السنين وتغيرت الظروف ومهما واجهنا في هذي الدنيا نبقى دايم سند لبعض وقلب واحد ما يفرقه شي ما ابي من الدنيا شي ولا اتمنى اي امنيه ثانيه كثر ما ابيك تكونين معي في كل خطوه وفي كل سنه جديده تدخل علينا تكونين شريكه ايامي وضحكتي وعمري كله لين اخر نفس فيني كل عام وانتي حبيبتي يا لولي وكل عام وانتي اجمل شي في حياتي وكل عام وانا احبك اكثر من اللي قبله وعسى سنيني كلها تبدا وتنتهي معك وما تخلى منك ابدا</div>
+    </div>
+  </div>
+  <div class="brand-foot">صُنعت بمحبة 🤍 for Loly</div>
+
+  <script>
+    var target = Date.UTC(2026, 11, 30, 21, 0, 0);
+    var isReady = false;
+    var timerId = null;
+
+    var clockTime = document.getElementById("clockTime");
+    var clockStatus = document.getElementById("clockStatus");
+    var lockBadge = document.getElementById("lockBadge");
+    var openBtn = document.getElementById("openBtn");
+    var footerNote = document.getElementById("footerNote");
+    var unlocked = document.getElementById("unlocked");
+    var song = document.getElementById("song");
+    var playBtn = document.getElementById("playBtn");
+
+    function pad(n) {
+      return n < 10 ? "0" + n : "" + n;
+    }
+
+    function updateClock() {
+      var nowMs = Date.now();
+
+      if (nowMs >= target) {
+        isReady = true;
+        clockTime.textContent = "00:00";
+        clockStatus.textContent = "حان موعد فتح الرسالة";
+        lockBadge.textContent = "💘";
+        openBtn.className = "open-btn ready";
+        footerNote.textContent = "انفتح الموعد — اضغطي لفتح الرسالة والأغنية";
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        return;
+      }
+
+      var riyadhDate = new Date(nowMs + (3 * 60 * 60 * 1000));
+      var h = pad(riyadhDate.getUTCHours());
+      var m = pad(riyadhDate.getUTCMinutes());
+      var s = pad(riyadhDate.getUTCSeconds());
+
+      clockTime.textContent = h + ":" + m + ":" + s;
+      clockStatus.textContent = "";
+    }
+
+    updateClock();
+    timerId = setInterval(updateClock, 1000);
+
+    openBtn.onclick = function () {
+      if (!isReady) {
+        footerNote.textContent = "لسه ما جاء الموعد، تفتح الساعة 12:00 الليل 💘";
+        return;
+      }
+      footerNote.textContent = "";
+      openBtn.style.display = "none";
+      unlocked.style.display = "block";
+      song.play().then(function () {
+        playBtn.textContent = "إيقاف الأغنية";
+      }).catch(function () {
+        playBtn.textContent = "تشغيل الأغنية";
+      });
+    };
+
+    playBtn.onclick = function () {
+      if (song.paused) {
+        song.play().then(function () {
+          playBtn.textContent = "إيقاف الأغنية";
+        }).catch(function () {
+          playBtn.textContent = "ارفعي song.mp3 أولاً";
+        });
+      } else {
+        song.pause();
+        playBtn.textContent = "تشغيل الأغنية";
+      }
+    };
+  </script>
+</body>
+</html>
